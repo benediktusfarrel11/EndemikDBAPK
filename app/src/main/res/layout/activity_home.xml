@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_app">
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EndemikDB"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_green"
+        android:layout_marginTop="18dp"
+        android:layout_marginStart="20dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <TextView
+        android:id="@+id/txtAuthor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="by Benediktus Farrel Armando | 2410501043"
+        android:textSize="10sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="2dp"
+        app:layout_constraintTop_toBottomOf="@id/txtTitle"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/searchView"
+        android:layout_width="0dp"
+        android:layout_height="42dp"
+        android:queryHint="Cari spesies..."
+        android:background="@color/search_background"
+        android:elevation="2dp"
+        android:paddingStart="6dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="150dp"
+        app:iconifiedByDefault="false"
+        app:layout_constraintTop_toBottomOf="@id/txtAuthor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- FAVORITE -->
+    <ImageView
+        android:id="@+id/iconFavorite"
+        android:layout_width="21dp"
+        android:layout_height="21dp"
+        android:src="@drawable/ic_favorite_outline"
+        android:tint="@color/top_icon_color"
+        android:layout_marginEnd="98dp"
+        app:layout_constraintTop_toTopOf="@id/searchView"
+        app:layout_constraintBottom_toBottomOf="@id/searchView"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- THEME -->
+    <ImageView
+        android:id="@+id/iconTheme"
+        android:layout_width="21dp"
+        android:layout_height="21dp"
+        android:src="@drawable/ic_theme"
+        android:tint="@color/top_icon_color"
+        android:layout_marginEnd="58dp"
+        app:layout_constraintTop_toTopOf="@id/searchView"
+        app:layout_constraintBottom_toBottomOf="@id/searchView"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- PROFILE -->
+    <ImageView
+        android:id="@+id/iconProfile"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/profile_icon"
+        android:tint="@color/top_icon_color"
+        android:layout_marginEnd="18dp"
+        app:layout_constraintTop_toTopOf="@id/searchView"
+        app:layout_constraintBottom_toBottomOf="@id/searchView"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- BANNER -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/bannerSlider"
+        android:layout_width="0dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintTop_toBottomOf="@id/searchView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- FILTER REGION -->
+    <HorizontalScrollView
+        android:id="@+id/filterScroll"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/bannerSlider"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="12dp">
+
+            <Button
+                android:id="@+id/btnSemua"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Semua"
+                android:textSize="10sp"
+                android:textColor="@color/filter_button_text"
+                android:backgroundTint="@color/filter_button_bg"/>
+
+            <Button
+                android:id="@+id/btnPapua"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Papua"
+                android:textSize="10sp"
+                android:textColor="@color/filter_button_text"
+                android:backgroundTint="@color/filter_button_bg"
+                android:layout_marginStart="8dp"/>
+
+            <Button
+                android:id="@+id/btnJawa"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Jawa"
+                android:textSize="10sp"
+                android:textColor="@color/filter_button_text"
+                android:backgroundTint="@color/filter_button_bg"
+                android:layout_marginStart="8dp"/>
+
+            <Button
+                android:id="@+id/btnSumatra"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Sumatra"
+                android:textSize="10sp"
+                android:textColor="@color/filter_button_text"
+                android:backgroundTint="@color/filter_button_bg"
+                android:layout_marginStart="8dp"/>
+
+            <Button
+                android:id="@+id/btnKalimantan"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Kalimantan"
+                android:textSize="10sp"
+                android:textColor="@color/filter_button_text"
+                android:backgroundTint="@color/filter_button_bg"
+                android:layout_marginStart="8dp"/>
+
+            <Button
+                android:id="@+id/btnSulawesi"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Sulawesi"
+                android:textSize="10sp"
+                android:textColor="@color/filter_button_text"
+                android:backgroundTint="@color/filter_button_bg"
+                android:layout_marginStart="8dp"/>
+
+            <Button
+                android:id="@+id/btnMaluku"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Maluku"
+                android:textSize="10sp"
+                android:textColor="@color/filter_button_text"
+                android:backgroundTint="@color/filter_button_bg"
+                android:layout_marginStart="8dp"/>
+
+            <Button
+                android:id="@+id/btnNusra"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Nusra"
+                android:textSize="10sp"
+                android:textColor="@color/filter_button_text"
+                android:backgroundTint="@color/filter_button_bg"
+                android:layout_marginStart="8dp"/>
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerEndemik"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:padding="8dp"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toBottomOf="@id/filterScroll"
+        app:layout_constraintBottom_toTopOf="@id/bottomNav"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/bottom_nav_bg"
+        app:itemIconTint="@color/bottom_nav_colors"
+        app:itemTextColor="@color/bottom_nav_colors"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_menu"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

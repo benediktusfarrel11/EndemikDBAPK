@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primary_green">#0B5D4E</color>
+    <color name="background_app">#FAFAFA</color>
+
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#666666</color>
+
+    <color name="search_background">#F1F1F1</color>
+
+    <!-- FILTER BUTTON -->
+    <color name="filter_button_bg">#E7D8F8</color>
+    <color name="filter_button_text">#503172</color>
+
+    <!-- TOP ICON -->
+    <color name="top_icon_color">#111111</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <color name="bottom_nav_bg">#FFFFFF</color>
+</resources>
